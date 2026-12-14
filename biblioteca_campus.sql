@@ -1,6 +1,5 @@
 -- =====================================================================
--- Taller - Ejercicio 2: Biblioteca Campus
--- Motor: MySQL 8
+-- Ejercicio 2: Biblioteca Campus
 -- El script se puede ejecutar completo de arriba hacia abajo y
 -- volver a ejecutar (empieza con DROP DATABASE IF EXISTS).
 -- =====================================================================
